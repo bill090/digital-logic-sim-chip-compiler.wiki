@@ -1,0 +1,1 @@
+This repo can be used by simply downloading it, and then inserting your save files into it. The desired result would be a chip save file that only uses AND and NOT gates. Please note that if a chip save file uses another chip, you will need to put that chip in the directory as well.
